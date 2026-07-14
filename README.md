@@ -1,36 +1,84 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Sri Home Care Service
 
-## Getting Started
+A professional, trustworthy, and responsive home healthcare service website built with **Next.js (App Router)**, **Tailwind CSS v4**, **shadcn/ui-styled components**, and **Framer Motion**.
 
-First, run the development server:
+The website is optimized for lightning-fast page loading, mobile responsiveness, high user conversion, and top local SEO search visibility in Bangalore.
 
+## 🚀 Live Demo & Development
+
+*   **Local Preview**: [http://localhost:3000](http://localhost:3000)
+*   **Production Build**: Ready for 1-click deployment on **Vercel**
+
+---
+
+## 🎨 Technology Stack
+
+*   **Next.js 16 (App Router)**: Supports server-side pre-rendering, automatic static generation, and optimal routing.
+*   **Tailwind CSS v4**: Utility-first CSS using CSS custom properties for modern variable overrides.
+*   **Framer Motion**: Smooth, high-performance, non-intrusive scroll animations and card transitions.
+*   **Lucide Icons**: Fast-loading SVG-based clinical icons.
+*   **React Hook Form + Zod**: Validated contact form that checks name lengths, Indian telephone formats, and terms consent.
+*   **shadcn/ui-styled Components**: Custom accessible UI primitives (`Button`, `Card`, `Input`, `Label`, `Select`, `Textarea`) located under `src/components/ui/`.
+
+---
+
+## 🛠️ Main Features
+
+1.  **Sticky Header**: High-visibility top header with logo, section links, and call-to-action phone button.
+2.  **Hero Section**: Business name, tagline, description, call buttons, and optimized visual background.
+3.  **11 Home Services**: Comprehensive list of services including Elderly Care, Injections, Catheterization, Vitals Monitoring, Wound Care, Ryle's Tube, Emergency Support, and ICU Patient care.
+4.  **Auto-Select Service CTA**: Clicking "Inquire Service" on any card automatically scrolls the page to the contact form and pre-selects that specific service in the dropdown selection!
+5.  **About Us Section**: Vetted qualifications, certificate badges, and trust indicators paired with next-optimized caregiver imagery.
+6.  **Validated Consultation Form**: Complete feedback logs, validation, and success status indicators.
+7.  **Interactive Local Maps**: Responsive embedded Google Maps indicating Hulimavu Lake Road office location.
+
+---
+
+## 📈 Local SEO & Search Engine Optimization
+
+To maximize local ranking search engine visibility in Bangalore:
+*   **Semantic HTML**: Structure uses one `<h1>` containing the primary keyword phrase and proper `<h2>` sections.
+*   **Schema.org structured data**: Native JSON-LD script for `MedicalBusiness` with correct coordinates, address, and offered services details.
+*   **Plain Text Formatting**: Address and phone are written in crawlable text format (not locked inside image files) to allow Google Maps linking.
+*   **Image Alt Text**: Next.js `<Image>` tags include detailed alt text for accessibility and search ranking.
+
+---
+
+## 💻 Getting Started Locally
+
+### Prerequisites
+Make sure you have [Node.js](https://nodejs.org) (v18+ recommended) and npm installed.
+
+### 1. Clone the project and navigate inside:
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+cd D:\Healthcare
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+### 2. Install dependencies:
+```bash
+npm install
+```
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+### 3. Start the Turbopack development server:
+```bash
+npm run dev
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+### 4. View in browser:
+Open [http://localhost:3000](http://localhost:3000) to see the live site.
 
-## Learn More
+### 5. Production build check:
+Check for compilation or build-time issues:
+```bash
+npm run build
+```
 
-To learn more about Next.js, take a look at the following resources:
+---
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## 🌐 Deployment to Vercel
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+This repository is fully optimized for Vercel deployment:
+1. Push this project to GitHub.
+2. Sign in to [Vercel](https://vercel.com) and click **Add New Project**.
+3. Import this repository.
+4. Click **Deploy**. Vercel will automatically detect the Next.js configurations, build the site, and host it.
